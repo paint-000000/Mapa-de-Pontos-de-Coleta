@@ -1,4 +1,3 @@
-// Pontos de coleta espalhados pela Grande SP (exemplo)
 const pontos = [
   { nome: "Coleta de Eletrônicos - Butantã", coords: [-23.56, -46.73] },
   { nome: "Reciclagem de Plástico - Pinheiros", coords: [-23.56, -46.69] },
@@ -8,16 +7,9 @@ const pontos = [
   { nome: "Reciclagem de Plástico - Vila Aurora", coords: [-23.55, -46.938] },
   { nome: "Coleta de Óleo Usado - Jd. Rainha", coords: [-23.543, -46.928] },
 
-  // Pontos mais ao norte
   { nome: "Coleta Zona Norte - Santana", coords: [-23.49, -46.63] },
-
-  // Pontos na Zona Leste
   { nome: "Coleta Zona Leste - Itaquera", coords: [-23.55, -46.48] },
-
-  // Pontos na Zona Sul
   { nome: "Coleta Zona Sul - Santo Amaro", coords: [-23.65, -46.7] },
-
-  // Pontos no ABC Paulista
   { nome: "Coleta em Santo André", coords: [-23.67, -46.53] },
   { nome: "Coleta em São Bernardo do Campo", coords: [-23.7, -46.55] },
 ];
@@ -64,12 +56,12 @@ if (navigator.geolocation) {
         .bindPopup("Você está aqui!")
         .openPopup();
 
-      // Centraliza e da zoom na localização do usuário
+      // Centraliza e dá zoom na localização do usuário
       map.setView([lat, lng], 14);
     },
     () => {
       alert("Não foi possível acessar sua localização.");
-      // Opcional: aqui pode manter o mapa no fitBounds dos pontos
+      // Aqui pode manter o mapa no fitBounds dos pontos
     }
   );
 } else {

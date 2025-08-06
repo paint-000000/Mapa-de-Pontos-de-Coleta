@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="/img/São_Paulo.png" type="image/png" />
+  <!-- Título da página -->
+  <title>Mapa de Pontos de Coleta Sustentável</title>
+
+  <!-- Descrição para mecanismos de busca -->
+  <meta name="description" content="Mapa interativo com locais de coleta seletiva e reciclagem em Itapevi e região. Contribua para um mundo mais sustentável!">
+
+  <!-- Palavras-chave (menos usado, mas ainda vale) -->
+  <meta name="keywords" content="mapa, coleta seletiva, reciclagem, sustentabilidade, Itapevi, meio ambiente">
+
+  <!-- Autor -->
+  <meta name="author" content="Jonatas Gabriel">
+
+  <!-- Compatibilidade com Internet Explorer -->
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png">
+
+  <!-- CSS Local -->
+
+  <link rel="stylesheet" href="/css/staly.css">
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+  <!-- Open Graph (para redes sociais como Facebook, WhatsApp) -->
+  <meta property="og:title" content="Mapa de Pontos de Coleta Sustentável">
+  <meta property="og:description" content="Veja onde estão os pontos de coleta seletiva e contribua com o meio ambiente!">
+  <meta property="og:image" content="https://seudominio.com/imagem-preview.png">
+  <meta property="og:url" content="https://seudominio.com/">
+  <meta property="og:type" content="website">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mapa de Coleta Sustentável">
+  <meta name="twitter:description" content="Veja os pontos de coleta de reciclagem na sua cidade.">
+  <meta name="twitter:image" content="https://seudominio.com/imagem-preview.png">
+</head>
+
+
+<body>
+
+
+  <h1>Mapa de Pontos de Coleta Sustentável</h1>
+  <div id="map"></div>
+
+  <!-- Importa o JS do Leaflet -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <!-- Seu JS separado, com defer -->
+  <script src="mapa.js" defer></script>
+
+</body>
+
+</html>
